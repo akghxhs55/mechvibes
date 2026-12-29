@@ -1,0 +1,76 @@
+---
+whiskers:
+  version: "^2.10.0"
+  matrix:
+    - flavor
+  filename: "src/catppuccin-{{ flavor.identifier }}.json"
+accent: "mauve"
+---
+{%- set c = flavor.colors -%}
+{%- set primary = c[accent] -%}
+{#- Text on a colored fill: Crust in the dark flavors. In Latte, Base, or Text on fills too light for Base. -#}
+{%- set latte_light_fills = ["rosewater", "flamingo", "pink", "peach", "yellow", "sky"] -%}
+{%- if flavor.dark -%}
+  {%- set on_fill = c.crust -%}
+  {%- set on_light_fill = c.crust -%}
+{%- else -%}
+  {%- set on_fill = c.base -%}
+  {%- set on_light_fill = c.text -%}
+{%- endif -%}
+{%- if accent in latte_light_fills -%}
+  {%- set on_primary = on_light_fill -%}
+{%- else -%}
+  {%- set on_primary = on_fill -%}
+{%- endif -%}
+{
+  "format": 1,
+  "name": "Catppuccin {{ flavor.name }}",
+  "description": "Soothing pastel theme. Unofficial port of the Catppuccin palette.",
+  "colors": {
+    "custom": {
+      "css": {% filter json_encode -%}
+color-scheme: {% if flavor.dark %}dark{% else %}light{% endif %};
+--color-base-100: #{{ c.base.hex }};
+--color-base-200: #{{ c.mantle.hex }};
+--color-base-300: #{{ c.crust.hex }};
+--color-base-content: #{{ c.text.hex }};
+--color-primary: #{{ primary.hex }};
+--color-primary-content: #{{ on_primary.hex }};
+--color-secondary: #{{ c.pink.hex }};
+--color-secondary-content: #{{ on_light_fill.hex }};
+--color-accent: #{{ c.teal.hex }};
+--color-accent-content: #{{ on_fill.hex }};
+--color-neutral: #{{ c.surface0.hex }};
+--color-neutral-content: #{{ c.text.hex }};
+--color-info: #{{ c.blue.hex }};
+--color-info-content: #{{ on_fill.hex }};
+--color-success: #{{ c.green.hex }};
+--color-success-content: #{{ on_fill.hex }};
+--color-warning: #{{ c.yellow.hex }};
+--color-warning-content: #{{ on_light_fill.hex }};
+--color-error: #{{ c.red.hex }};
+--color-error-content: #{{ on_fill.hex }};
+--radius-selector: 1rem;
+--radius-field: 0.5rem;
+--radius-box: 0.75rem;
+--size-selector: 0.25rem;
+--size-field: 0.25rem;
+--border: 1px;
+--depth: 0;
+--noise: 0;
+{%- endfilter %}
+    }
+  },
+  "logo": {
+    "border_color": "var(--color-primary)",
+    "text_color": "var(--color-primary)",
+    "shadow_color": "var(--color-primary)",
+    "background_color": "var(--color-base-300)",
+    "background_image": null,
+    "use_background_image": false,
+    "muted_background": "var(--color-base-200)",
+    "muted_background_image": null,
+    "use_muted_background_image": false,
+    "dimmed_when_muted": true
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "format": 1,
+  "name": "Catppuccin Macchiato",
+  "description": "Soothing pastel theme. Unofficial port of the Catppuccin palette.",
+  "colors": {
+    "custom": {
+      "css": "color-scheme: dark;\n--color-base-100: #24273a;\n--color-base-200: #1e2030;\n--color-base-300: #181926;\n--color-base-content: #cad3f5;\n--color-primary: #c6a0f6;\n--color-primary-content: #181926;\n--color-secondary: #f5bde6;\n--color-secondary-content: #181926;\n--color-accent: #8bd5ca;\n--color-accent-content: #181926;\n--color-neutral: #363a4f;\n--color-neutral-content: #cad3f5;\n--color-info: #8aadf4;\n--color-info-content: #181926;\n--color-success: #a6da95;\n--color-success-content: #181926;\n--color-warning: #eed49f;\n--color-warning-content: #181926;\n--color-error: #ed8796;\n--color-error-content: #181926;\n--radius-selector: 1rem;\n--radius-field: 0.5rem;\n--radius-box: 0.75rem;\n--size-selector: 0.25rem;\n--size-field: 0.25rem;\n--border: 1px;\n--depth: 0;\n--noise: 0;"
+    }
+  },
+  "logo": {
+    "border_color": "var(--color-primary)",
+    "text_color": "var(--color-primary)",
+    "shadow_color": "var(--color-primary)",
+    "background_color": "var(--color-base-300)",
+    "background_image": null,
+    "use_background_image": false,
+    "muted_background": "var(--color-base-200)",
+    "muted_background_image": null,
+    "use_muted_background_image": false,
+    "dimmed_when_muted": true
+  }
+}

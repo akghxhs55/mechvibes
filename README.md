@@ -53,16 +53,17 @@ Each theme sets the colors and the logo style. To keep your own logo, untick **L
 
 ## Building
 
-The themes are generated from Catppuccin's official [`palette.json`](https://github.com/catppuccin/palette) (v1.8.0) with Python and no other dependencies:
+The themes are generated from [`mechvibes.tera`](mechvibes.tera) with [Whiskers](https://whiskers.catppuccin.com), then packed into `.mvtheme` files with Python:
 
 ```sh
-python build.py
+whiskers mechvibes.tera
+python pack.py
 ```
 
-The default accent is Mauve. To use another one:
+The default accent is Mauve. To use another one, replace the first command with:
 
 ```sh
-python build.py --accent blue
+whiskers mechvibes.tera --overrides '{"accent": "blue"}'
 ```
 
 ## 💝 Thanks to

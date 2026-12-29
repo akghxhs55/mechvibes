@@ -1,0 +1,22 @@
+{
+  "format": 1,
+  "name": "Catppuccin Frappé",
+  "description": "Soothing pastel theme. Unofficial port of the Catppuccin palette.",
+  "colors": {
+    "custom": {
+      "css": "color-scheme: dark;\n--color-base-100: #303446;\n--color-base-200: #292c3c;\n--color-base-300: #232634;\n--color-base-content: #c6d0f5;\n--color-primary: #ca9ee6;\n--color-primary-content: #232634;\n--color-secondary: #f4b8e4;\n--color-secondary-content: #232634;\n--color-accent: #81c8be;\n--color-accent-content: #232634;\n--color-neutral: #414559;\n--color-neutral-content: #c6d0f5;\n--color-info: #8caaee;\n--color-info-content: #232634;\n--color-success: #a6d189;\n--color-success-content: #232634;\n--color-warning: #e5c890;\n--color-warning-content: #232634;\n--color-error: #e78284;\n--color-error-content: #232634;\n--radius-selector: 1rem;\n--radius-field: 0.5rem;\n--radius-box: 0.75rem;\n--size-selector: 0.25rem;\n--size-field: 0.25rem;\n--border: 1px;\n--depth: 0;\n--noise: 0;"
+    }
+  },
+  "logo": {
+    "border_color": "var(--color-primary)",
+    "text_color": "var(--color-primary)",
+    "shadow_color": "var(--color-primary)",
+    "background_color": "var(--color-base-300)",
+    "background_image": null,
+    "use_background_image": false,
+    "muted_background": "var(--color-base-200)",
+    "muted_background_image": null,
+    "use_muted_background_image": false,
+    "dimmed_when_muted": true
+  }
+}
