@@ -1,7 +1,7 @@
 {
   "format": 1,
   "name": "Catppuccin Mocha",
-  "description": "Soothing pastel theme. Unofficial port of the Catppuccin palette.",
+  "description": "Soothing pastel theme for Mechvibes.",
   "colors": {
     "custom": {
       "css": "color-scheme: dark;\n--color-base-100: #1e1e2e;\n--color-base-200: #181825;\n--color-base-300: #11111b;\n--color-base-content: #cdd6f4;\n--color-primary: #cba6f7;\n--color-primary-content: #11111b;\n--color-secondary: #f5c2e7;\n--color-secondary-content: #11111b;\n--color-accent: #94e2d5;\n--color-accent-content: #11111b;\n--color-neutral: #313244;\n--color-neutral-content: #cdd6f4;\n--color-info: #89b4fa;\n--color-info-content: #11111b;\n--color-success: #a6e3a1;\n--color-success-content: #11111b;\n--color-warning: #f9e2af;\n--color-warning-content: #11111b;\n--color-error: #f38ba8;\n--color-error-content: #11111b;\n--radius-selector: 1rem;\n--radius-field: 0.5rem;\n--radius-box: 0.75rem;\n--size-selector: 0.25rem;\n--size-field: 0.25rem;\n--border: 1px;\n--depth: 0;\n--noise: 0;"

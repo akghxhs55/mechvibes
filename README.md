@@ -15,9 +15,6 @@
 	<img src="assets/preview.webp" width="450" alt="Mechvibes in all four Catppuccin flavors"/>
 </p>
 
-> [!NOTE]
-> This is an unofficial community port. It is not affiliated with Catppuccin or Mechvibes.
-
 ## Previews
 
 <details>

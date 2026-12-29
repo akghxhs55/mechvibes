@@ -1,7 +1,7 @@
 {
   "format": 1,
   "name": "Catppuccin Latte",
-  "description": "Soothing pastel theme. Unofficial port of the Catppuccin palette.",
+  "description": "Soothing pastel theme for Mechvibes.",
   "colors": {
     "custom": {
       "css": "color-scheme: light;\n--color-base-100: #eff1f5;\n--color-base-200: #e6e9ef;\n--color-base-300: #dce0e8;\n--color-base-content: #4c4f69;\n--color-primary: #8839ef;\n--color-primary-content: #eff1f5;\n--color-secondary: #ea76cb;\n--color-secondary-content: #4c4f69;\n--color-accent: #179299;\n--color-accent-content: #eff1f5;\n--color-neutral: #ccd0da;\n--color-neutral-content: #4c4f69;\n--color-info: #1e66f5;\n--color-info-content: #eff1f5;\n--color-success: #40a02b;\n--color-success-content: #eff1f5;\n--color-warning: #df8e1d;\n--color-warning-content: #4c4f69;\n--color-error: #d20f39;\n--color-error-content: #eff1f5;\n--radius-selector: 1rem;\n--radius-field: 0.5rem;\n--radius-box: 0.75rem;\n--size-selector: 0.25rem;\n--size-field: 0.25rem;\n--border: 1px;\n--depth: 0;\n--noise: 0;"

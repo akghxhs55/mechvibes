@@ -25,7 +25,7 @@ accent: "mauve"
 {
   "format": 1,
   "name": "Catppuccin {{ flavor.name }}",
-  "description": "Soothing pastel theme. Unofficial port of the Catppuccin palette.",
+  "description": "Soothing pastel theme for Mechvibes.",
   "colors": {
     "custom": {
       "css": {% filter json_encode -%}
