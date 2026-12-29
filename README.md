@@ -6,9 +6,9 @@
 </h3>
 
 <p align="center">
-	<a href="https://github.com/akghxhs55/catppuccin-mechvibes/stargazers"><img src="https://img.shields.io/github/stars/akghxhs55/catppuccin-mechvibes?colorA=363a4f&colorB=b7bdf8&style=for-the-badge" alt="Stars"></a>
-	<a href="https://github.com/akghxhs55/catppuccin-mechvibes/issues"><img src="https://img.shields.io/github/issues/akghxhs55/catppuccin-mechvibes?colorA=363a4f&colorB=f5a97f&style=for-the-badge" alt="Issues"></a>
-	<a href="https://github.com/akghxhs55/catppuccin-mechvibes/contributors"><img src="https://img.shields.io/github/contributors/akghxhs55/catppuccin-mechvibes?colorA=363a4f&colorB=a6da95&style=for-the-badge" alt="Contributors"></a>
+	<a href="https://github.com/akghxhs55/mechvibes/stargazers"><img src="https://img.shields.io/github/stars/akghxhs55/mechvibes?colorA=363a4f&colorB=b7bdf8&style=for-the-badge" alt="Stars"></a>
+	<a href="https://github.com/akghxhs55/mechvibes/issues"><img src="https://img.shields.io/github/issues/akghxhs55/mechvibes?colorA=363a4f&colorB=f5a97f&style=for-the-badge" alt="Issues"></a>
+	<a href="https://github.com/akghxhs55/mechvibes/contributors"><img src="https://img.shields.io/github/contributors/akghxhs55/mechvibes?colorA=363a4f&colorB=a6da95&style=for-the-badge" alt="Contributors"></a>
 </p>
 
 <p align="center">
