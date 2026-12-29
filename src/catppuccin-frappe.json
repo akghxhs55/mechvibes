@@ -4,7 +4,7 @@
   "description": "Soothing pastel theme for Mechvibes.",
   "colors": {
     "custom": {
-      "css": "color-scheme: dark;\n--color-base-100: #303446;\n--color-base-200: #292c3c;\n--color-base-300: #232634;\n--color-base-content: #c6d0f5;\n--color-primary: #ca9ee6;\n--color-primary-content: #232634;\n--color-secondary: #f4b8e4;\n--color-secondary-content: #232634;\n--color-accent: #81c8be;\n--color-accent-content: #232634;\n--color-neutral: #414559;\n--color-neutral-content: #c6d0f5;\n--color-info: #8caaee;\n--color-info-content: #232634;\n--color-success: #a6d189;\n--color-success-content: #232634;\n--color-warning: #e5c890;\n--color-warning-content: #232634;\n--color-error: #e78284;\n--color-error-content: #232634;\n--radius-selector: 1rem;\n--radius-field: 0.5rem;\n--radius-box: 0.75rem;\n--size-selector: 0.25rem;\n--size-field: 0.25rem;\n--border: 1px;\n--depth: 0;\n--noise: 0;"
+      "css": "color-scheme: dark;\n--color-base-100: #303446;\n--color-base-200: #292c3c;\n--color-base-300: #232634;\n--color-base-content: #c6d0f5;\n--color-primary: #ca9ee6;\n--color-primary-content: #303446;\n--color-secondary: #f4b8e4;\n--color-secondary-content: #303446;\n--color-accent: #81c8be;\n--color-accent-content: #303446;\n--color-neutral: #414559;\n--color-neutral-content: #c6d0f5;\n--color-info: #8caaee;\n--color-info-content: #303446;\n--color-success: #a6d189;\n--color-success-content: #303446;\n--color-warning: #e5c890;\n--color-warning-content: #303446;\n--color-error: #e78284;\n--color-error-content: #303446;\n--radius-selector: 1rem;\n--radius-field: 0.5rem;\n--radius-box: 0.75rem;\n--size-selector: 0.25rem;\n--size-field: 0.25rem;\n--border: 1px;\n--depth: 0;\n--noise: 0;"
     }
   },
   "logo": {

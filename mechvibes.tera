@@ -8,13 +8,12 @@ accent: "mauve"
 ---
 {%- set c = flavor.colors -%}
 {%- set primary = c[accent] -%}
-{#- Text on a colored fill: Crust in the dark flavors. In Latte, Base, or Text on fills too light for Base. -#}
+{#- Text on a colored fill is Base, as in the style guide. Latte uses Text on the fills that are too light for Base. -#}
 {%- set latte_light_fills = ["rosewater", "flamingo", "pink", "peach", "yellow", "sky"] -%}
+{%- set on_fill = c.base -%}
 {%- if flavor.dark -%}
-  {%- set on_fill = c.crust -%}
-  {%- set on_light_fill = c.crust -%}
+  {%- set on_light_fill = c.base -%}
 {%- else -%}
-  {%- set on_fill = c.base -%}
   {%- set on_light_fill = c.text -%}
 {%- endif -%}
 {%- if accent in latte_light_fills -%}
