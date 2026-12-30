@@ -36,7 +36,8 @@
 
 ## Usage
 
-Requires Mechvibes 3.3.0 or later.
+> [!IMPORTANT]
+> Requires Mechvibes 3.3.0 or later.
 
 1. Download the flavor of your choice:
    [🌻 Latte](themes/catppuccin-latte.mvtheme),
@@ -46,7 +47,8 @@ Requires Mechvibes 3.3.0 or later.
 2. In Mechvibes, open **Customize** and click **Import**, or drop the file on the window.
 3. Click **Use this theme**.
 
-Each theme sets the colors and the logo style. To keep your own logo, untick **Logo** in the import dialog.
+> [!NOTE]
+> Each theme sets the colors and the logo style. To keep your own logo, untick **Logo** in the import dialog.
 
 ## Building
 
